@@ -16,6 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWix+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8x7nTov4pQ5lYx04ecqIHQzL/3mZ8xg==" crossorigin="anonymous" referrerpolicy="no-referrer">
   <style>
     :root {
       --bg: #0a0a0f;
@@ -511,7 +512,7 @@
       transition: color var(--transition);
     }
 
-    .footer-social span {
+    .footer-social a {
       width: 2rem;
       height: 2rem;
       display: inline-flex;
@@ -524,14 +525,44 @@
     }
 
     .footer-links a:hover,
-    .footer-social span:hover {
+    .footer-social a:hover {
       color: var(--gold);
     }
 
-    .footer-social span:hover {
+    .footer-social a:hover {
       border-color: rgba(255, 215, 0, 0.45);
       background: rgba(255, 215, 0, 0.09);
       transform: translateY(-2px);
+    }
+
+    .footer-social i {
+      font-size: 0.95rem;
+    }
+
+    .policy {
+      text-align: left;
+    }
+
+    .policy-content {
+      margin: 1.5rem auto 0;
+      max-width: 840px;
+      padding: 1.2rem;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.02);
+      color: #c9cee5;
+    }
+
+    .policy-content h3 {
+      margin: 0.2rem 0 0.35rem;
+      color: #f2f4ff;
+      font-size: 1rem;
+    }
+
+    .policy-content p {
+      margin: 0 0 0.85rem;
+      font-size: 0.94rem;
+      color: #adb3cc;
     }
 
     .footer-meta {
@@ -681,7 +712,7 @@
 
     <section class="social-proof section" id="social-proof">
       <div class="container">
-        <p class="social-proof-main">🎬 Join 0+ people waiting for smarter seat selection</p>
+        <p class="social-proof-main">🎬 Be one of the first waiting for smarter seat selection</p>
         <p class="social-proof-sub">Coming soon to Cineplex and more</p>
       </div>
     </section>
@@ -762,6 +793,22 @@
         </div>
       </div>
     </section>
+
+    <section class="section policy" id="privacy-policy">
+      <div class="container">
+        <h2 class="section-title">Privacy Policy</h2>
+        <div class="policy-content">
+          <h3>What we collect</h3>
+          <p>When you join our waitlist, we collect your email address so we can notify you when GoldSeats launches.</p>
+          <h3>How we use your information</h3>
+          <p>We only use your email for product updates, launch announcements, and early access invitations related to GoldSeats.</p>
+          <h3>Data sharing</h3>
+          <p>We do not sell your personal information. We may use trusted service providers, like Formspree, to process waitlist submissions.</p>
+          <h3>Your choice</h3>
+          <p>You can unsubscribe from future emails at any time. For privacy questions, contact us through the Contact link below.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -771,13 +818,13 @@
         <p>GoldSeats — The smartest way to pick your seat.</p>
       </div>
       <div class="footer-links" aria-label="Footer links">
-        <a href="#">Privacy Policy</a>
+        <a href="#privacy-policy">Privacy Policy</a>
         <a href="#">Contact</a>
       </div>
       <div class="footer-social" aria-label="Social placeholders">
-        <span aria-label="Twitter or X">𝕏</span>
-        <span aria-label="Instagram">◉</span>
-        <span aria-label="TikTok">♪</span>
+        <a href="#" aria-label="Twitter or X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
       </div>
     </div>
     <div class="container footer-meta">
